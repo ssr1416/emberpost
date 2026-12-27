@@ -1,0 +1,5 @@
+*.html linguist-generated=true
+design/sprites.json linguist-generated=true
+*.png binary
+*.jpg binary
+*.mp3 binary
